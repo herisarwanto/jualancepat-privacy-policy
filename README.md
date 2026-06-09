@@ -1,1 +1,0 @@
-# jualancepat-privacy-police
